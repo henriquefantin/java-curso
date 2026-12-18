@@ -1,0 +1,10 @@
+/ApiStreamsGenerics/
+.idea/
+*.iml
+out/
+*.class
+target/
+build/
+.gradle/
+.env
+.env.*
