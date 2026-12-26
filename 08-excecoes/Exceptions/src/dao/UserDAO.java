@@ -1,5 +1,6 @@
 package dao;
 
+import exception.EmptyStorageException;
 import exception.UserNotFoundException;
 import model.UserModel;
 
@@ -31,6 +32,7 @@ public class UserDAO {
     }
 
     public UserModel findById(final long id){
+        verifyStorage();
         var messageError = String.format("Não existe um usuário com o ID %s cadastrado.", id);
         return models.stream()
                 .filter(u -> u.getId() == id)
@@ -39,6 +41,18 @@ public class UserDAO {
     }
 
     public List<UserModel> findAll(){
-        return models;
+        List<UserModel> result;
+        try {
+            verifyStorage();
+            result = models;
+        } catch (EmptyStorageException ex) {
+            ex.printStackTrace();
+            result = new ArrayList<>();
+        }
+        return result;
+    }
+
+    private void verifyStorage(){
+        if(models.isEmpty()) throw new EmptyStorageException("O armazenamento está vazio");
     }
 }
