@@ -12,8 +12,15 @@ Projetos e exercicios de estudo em Java. Cada projeto tem sua propria pasta `src
 | `06-datas-e-horas` | Date, Calendar e API java.time |
 | `07-concorrencia` | Threads, Runnable e filas concorrentes |
 | `08-excecoes` | Exceptions e tratamento de erros |
-| `Annotations` | Annotations em runtime, Reflection e serializacao personalizada (Gradle) |
+| `09-annotations` | Annotations em runtime, Reflection e Annotation Processor (Gradle) |
+| `10-spring` | Design patterns com Spring Boot, Spring Data JPA, H2 e OpenFeign |
 | `Teste` | Exercicio ByteBank: deposito, saque e validacoes |
 | `Exercícios` | Enunciados em Markdown |
 
-Use JDK 21 para compilar os exemplos. O projeto `Annotations` usa Gradle e a estrutura `src/main/java`; abra-o como projeto Gradle. Abra a pasta do projeto desejado, marque `src` como pasta de fontes (se necessario) e execute sua classe `Main`.
+Use JDK 21 para compilar os exemplos. Os projetos em `09-annotations` e `10-spring` usam Gradle e a estrutura `src/main/java`; abra cada projeto pelo seu `settings.gradle.kts`. Abra a pasta do projeto desejado, marque `src` como pasta de fontes (se necessario) e execute sua classe `Main`.
+
+## Projetos Gradle
+
+- `09-annotations/Annotations`: annotations em runtime e serializacao via Reflection.
+- `09-annotations/annotation-processor`: geracao de `PersonBuilder` durante a compilacao, com os modulos `annotation`, `processor` e `sample`.
+- `10-spring/spring`: laboratorio de Singleton, Strategy e Facade, adaptado do [repositorio da DIO](https://github.com/digitalinnovationone/lab-padroes-projeto-spring). Execute `spring.gof.Application` e acesse `http://localhost:8080/clientes`.
