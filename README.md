@@ -13,7 +13,7 @@ Projetos e exercicios de estudo em Java. Cada projeto tem sua propria pasta `src
 | `07-concorrencia` | Threads, Runnable e filas concorrentes |
 | `08-excecoes` | Exceptions e tratamento de erros |
 | `09-annotations` | Annotations em runtime, Reflection e Annotation Processor (Gradle) |
-| `10-spring` | Design patterns com Spring Boot, Spring Data JPA, H2 e OpenFeign |
+| [`10-spring`](10-spring/spring/) | Simulador de crédito pessoal e consignado com Spring Boot, Spring Data JPA, H2 e OpenFeign |
 | `Teste` | Exercicio ByteBank: deposito, saque e validacoes |
 | `Exercícios` | Enunciados em Markdown |
 
@@ -23,4 +23,4 @@ Use JDK 21 para compilar os exemplos. Os projetos em `09-annotations` e `10-spri
 
 - `09-annotations/Annotations`: annotations em runtime e serializacao via Reflection.
 - `09-annotations/annotation-processor`: geracao de `PersonBuilder` durante a compilacao, com os modulos `annotation`, `processor` e `sample`.
-- `10-spring/spring`: laboratorio de Singleton, Strategy e Facade, adaptado do [repositorio da DIO](https://github.com/digitalinnovationone/lab-padroes-projeto-spring). Execute `spring.gof.Application` e acesse `http://localhost:8080/clientes`.
+- [Simulador de crédito](10-spring/spring/) — evolução do [laboratório da DIO](https://github.com/digitalinnovationone/lab-padroes-projeto-spring). A API usa Strategy para aplicar taxas e limites por modalidade. O README do módulo mostra como comparar as parcelas para o mesmo cliente.

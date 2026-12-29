@@ -1,5 +1,7 @@
 package spring.gof.model;
 
+import java.math.BigDecimal;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -13,8 +15,17 @@ public class Cliente {
 	@GeneratedValue(strategy = GenerationType.AUTO)
 	private Long id;
 	private String nome;
+	private BigDecimal rendaMensal;
 	@ManyToOne
 	private Endereco endereco;
+
+	public BigDecimal getRendaMensal() {
+		return rendaMensal;
+	}
+
+	public void setRendaMensal(BigDecimal rendaMensal) {
+		this.rendaMensal = rendaMensal;
+	}
 
 	public Long getId() {
 		return id;
